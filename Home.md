@@ -20,5 +20,5 @@ Polyglot Persistance primer for Node Js Resful Services
 
 ## Device API
 
-[Device API Documentation](https://www.google.com)
+[Device API Documentation](https://github.com/Thingyiot/alles/wiki/Device-API)
 

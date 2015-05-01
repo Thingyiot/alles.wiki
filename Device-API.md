@@ -12,8 +12,8 @@ Request:
 ```
 
 {
-	"newRecord":{
-
+        "query":"create",
+	"record":{
 		     "deviceUID":12231,
 		     "deviceType":"String",
 		     "deviceName" :"String",
@@ -21,7 +21,8 @@ Request:
 		     "deviceIP" :"String",
 		     "deviceMAC" :"String",
 		     "created" :"String"
-		}
+		},
+         "token":""
 }
 
 

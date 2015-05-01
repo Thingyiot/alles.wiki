@@ -48,7 +48,7 @@ Response:
 
 ```
 
-## Find a device 
+## Find a Device 
 
 URL :
  http://localhost:9000/relational/mysql/device/findone
@@ -60,9 +60,10 @@ Request:
 
 ```
 {
-	"query":{
+	"query":"findOne",
+         "params":{
 	    "id":1
-	}
+	  }
 }
 
 ```

@@ -143,6 +143,32 @@ result: {
 ## Count Devices 
 
 
+URL :
+
+ http://localhost:9000/relational/mysql/device/count
+
+ Action:
+ Post
+
+Request:
+
+```
+{
+	"query":"count"
+}
+
+```
+
+Response
+
+```
+{
+result: {
+        count: 2
+        }
+}
+
+```
 
 ## Update Device
 

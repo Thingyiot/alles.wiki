@@ -164,9 +164,7 @@ Response
 
 ```
 {
-result: {
-        count: 2
-        }
+result: 6
 }
 
 ```

@@ -60,10 +60,11 @@ Request:
 
 ```
 {
-	"query":"findOne",
+    "query":"findOne",
      "params":{
-	    "id":1
-	  }
+        "id":1
+      },
+     "token":"XXXXXXXX"
 }
 
 ```
@@ -72,20 +73,17 @@ Response:
 
 ```
 {
-	result: {
-		responseBody: {
-		deviceUID: 12231
-		deviceType: "String"
-		deviceName: "String"
-		deviceBrand: "String"
-		deviceIP: "String"
-		deviceMAC: "String"
-		created: "String"
-		id: 1
-		}
-	}
+result: {
+       deviceUID: 12231,
+       deviceType: "String",
+       deviceName: "String",
+       deviceBrand: "String",
+       deviceIP: "String",
+       deviceMAC: "String",
+       created: "String",
+       id: 1
+  }
 }
-
 ```
 
 ## Find Many devices

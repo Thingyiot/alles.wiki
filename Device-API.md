@@ -136,3 +136,15 @@ result: {
 }
 
 ```
+
+## Count Devices 
+
+
+
+## Update Device
+
+
+
+## Delete Device
+
+ 

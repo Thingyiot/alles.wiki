@@ -175,9 +175,6 @@ result: 6
 
 ## Delete Device
 
- 
-## Find a Device 
-
 URL :
  http://localhost:9000/relational/mysql/device/delete
 

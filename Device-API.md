@@ -154,7 +154,8 @@ Request:
 
 ```
 {
-	"query":"count"
+	"query":"count",
+        "token":"XXXXXXXX"
 }
 
 ```

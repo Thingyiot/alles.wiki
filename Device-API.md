@@ -61,7 +61,7 @@ Request:
 ```
 {
 	"query":"findOne",
-         "params":{
+     "params":{
 	    "id":1
 	  }
 }

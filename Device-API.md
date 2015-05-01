@@ -14,7 +14,7 @@ Request:
 { 
     "query":"create",
 	"record":{
-		     "deviceUID":12231,
+		     "deviceUID":1234,
 		     "deviceType":"String",
 		     "deviceName" :"String",
 		     "deviceBrand" :"String",
@@ -22,7 +22,7 @@ Request:
 		     "deviceMAC" :"String",
 		     "created" :"String"
 		},
-        "token":""
+        "token":"XXXXXXXX"
 }
 
 

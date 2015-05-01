@@ -1,5 +1,5 @@
 
-## Create a device 
+## Create a Device 
 
 URL :
  http://localhost:9000/relational/mysql/device/create

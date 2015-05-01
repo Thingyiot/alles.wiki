@@ -32,19 +32,18 @@ Response:
 
 ```
 {
-inserted: {
-	requestBody: {
-		newRecord: {
-		deviceUID: 12231
-		deviceType: "String"
-		deviceName: "String"
-		deviceBrand: "String"
-		deviceIP: "String"
-		deviceMAC: "String"
-		created: "String"
-		id: null
-		}
-	}
+  inserted: {
+     record: {
+        deviceUID: 1234,
+        deviceType: "String",
+        deviceName: "String",
+        deviceBrand: "String",
+        deviceIP: "String",
+        deviceMAC: "String",
+        created: "String",
+        id: 6
+    }
+  }
 }
 
 ```

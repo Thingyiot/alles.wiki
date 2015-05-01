@@ -87,6 +87,9 @@ Response:
 
 ```
 
+## Find Many devices
+
+
 URL :
 
  http://localhost:9000/relational/mysql/device/findMany

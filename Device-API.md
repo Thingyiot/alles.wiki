@@ -12,7 +12,7 @@ Request:
 ```
 
 { 
-        "query":"create",
+    "query":"create",
 	"record":{
 		     "deviceUID":12231,
 		     "deviceType":"String",

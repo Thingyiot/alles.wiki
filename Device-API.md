@@ -100,10 +100,11 @@ Request:
 
 ```
 {
-	"query":
-	{
-	"id":[1,2]
-    }
+    "query":"findMany",
+     "params":{
+        "id":[1,2]
+      },
+     "token":"XXXXXXXX"
 }
 
 ```

@@ -9,14 +9,6 @@ Polyglot Persistance primer for Node Js Resful Services
 
 2) MySql
 
-3) MariaDB
-
-4) PostgreSQL
-
-5) Amazon Redshift
-
-6) SQLite
-
 
 ## Device API
 

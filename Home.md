@@ -5,9 +5,9 @@ Polyglot Persistance primer for Node Js Resful Services
 
 ###Support 
 
-1) MongoDB
+1) Document: MongoDB
 
-2) MySql
+2) Relational: MySql
 
 
 ## Device API
